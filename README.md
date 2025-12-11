@@ -1,0 +1,1 @@
+A dataset of 50,000 randomly selected Spotify tracks is used to train a classifier that predicts the genre of each song. This was my capstone project for the Fundamentals of Machine Learning course @ NYU.
